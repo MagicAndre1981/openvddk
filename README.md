@@ -155,6 +155,16 @@ without liability for damages (sections 7 and 8 of the licence). There is
 no guaranteed response time. Questions and problem reports go to the issue
 tracker; other enquiries to hello@openvddk.com.
 
+## Sponsors
+
+OpenVDDK is free and stays free. Sponsorship pays for the test lab, where
+every release is compared with VMware's library on real vSphere systems,
+and for maintainer time.
+
+[Become a sponsor](https://github.com/sponsors/openvddk)
+
+No sponsors yet. Yours could be the first name here.
+
 ## Licence
 
 Licensed under the Apache License, Version 2.0: see [LICENSE](LICENSE) and
